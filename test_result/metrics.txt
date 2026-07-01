@@ -1,0 +1,89 @@
+metrics
+
+1nd batch
+
+Loss : 1.2641
+Perplexity : 3.5400
+MLM Accuracy : 0.6691
+F1 Score : 0.6638
+Total Parameters: 124,218,969
+batch = 1
+
+2rd batch
+
+Loss : 1.1563
+Perplexity : 3.1783
+MLM Accuracy : 0.7024
+F1 Score : 0.6958
+Total Parameters: 124,218,969
+batch = 2
+
+3th batch (batch size = 4)
+
+Loss : 1.1187
+Perplexity : 3.0609
+MLM Accuracy : 0.7131
+F1 Score : 0.7071
+Total Parameters: 124,218,969
+
+13871.6s 8050 Epoch 1 | Train Loss: 2.3778 | Val Loss: 2.3214
+13871.6s 8051 Val loss improved (inf → 2.3214). Saving model...
+
+4th batch
+
+Loss : 1.1033
+Perplexity : 3.0140
+MLM Accuracy : 0.7187
+F1 Score : 0.7125
+Total Parameters: 124,218,969
+
+17483.8s 9157 Epoch 1 | Train Loss: 2.3512 | Val Loss: 2.3028
+17483.8s 9158 Val loss improved (inf → 2.3028). Saving model...
+
+5th batch
+
+15937.1s 8672 Epoch 1 | Train Loss: 2.2779 | Val Loss: 2.2803
+15937.1s 8673 Val loss improved (inf → 2.2803). Saving model...
+
+
+Loss : 1.0793
+Perplexity : 2.9427
+MLM Accuracy : 0.7258
+F1 Score : 0.7203
+Total Parameters: 124,218,969
+
+6th batch
+
+23926.5s 12544 Epoch 1 | Train Loss: 2.2831 | Val Loss: 2.2569
+23926.5s 12545 Val loss improved (inf → 2.2569). Saving model...
+
+Using device: cuda
+Loss : 1.0731
+Perplexity : 2.9245
+MLM Accuracy : 0.7275
+F1 Score : 0.7223
+Total Parameters: 124,218,969
+
+
+7th batch
+
+29036.1s 16626 Epoch 1 | Train Loss: 2.2050 | Val Loss: 2.2116
+29036.1s 16627 Val loss improved (inf → 2.2116). Saving model...
+
+29161.8s 16635 Loss : 1.0250
+29161.8s 16636 Perplexity : 2.7872
+29161.8s 16637 MLM Accuracy : 0.7417
+29161.8s 16638 F1 Score : 0.7361
+29161.8s 16639 Total Parameters: 124,218,969
+
+8th batch
+
+Using device: cuda
+Loss : 0.9979
+Perplexity : 2.7126
+MLM Accuracy : 0.7502
+F1 Score : 0.7450
+Total Parameters: 124,218,969
+
+
+Pre_traning

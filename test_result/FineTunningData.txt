@@ -1,0 +1,11 @@
+Epoch 1 | Train Loss: 0.2322 | Val Loss: 0.8820 |
+Val Loss: 0.8820 | In-batch Validation Accuracy: 0.7972
+
+Epoch 2 | Train Loss: 0.2283 | Val Loss: 0.8651 |
+Val Loss: 0.8651 | In-batch Validation Accuracy: 0.8018
+
+Epoch 3 | Train Loss: 0.2227 | Val Loss: 0.8408 |
+Val Loss: 0.8408 | In-batch Validation Accuracy: 0.8074
+
+Epoch 4 | Train Loss: 0.2155 | Val Loss: 0.8142 |
+Val Loss: 0.8142 | In-batch Validation Accuracy: 0.8143
