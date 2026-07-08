@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BERT Model for Semantic Search
 
 A ModernBERT-style transformer encoder built from scratch in PyTorch, pre-trained with a masked language modeling (MLM) objective and fine-tuned for semantic search / passage retrieval. Given a natural language query, the model ranks candidate passages by semantic similarity rather than keyword overlap.
@@ -111,3 +112,9 @@ print(scores)  # higher score = more semantically relevant passage
 
 ## License
 [Add your license here, e.g., MIT]
+=======
+# copy the downloaded README.md into your project folder, then:
+git add README.md
+git commit -m "Add README"
+git push origin main
+>>>>>>> d9583cc3cf5134400831f854ce46cab931628116
