@@ -1,0 +1,14 @@
+# Ignore large model weights and checkpoints (e.g., .pt, .pth, .bin, .h5)
+*.pt
+*.pth
+*.bin
+*.h5
+
+# Ignore incomplete browser downloads
+*.crdownload
+
+# Ignore WhatsApp images or media if they aren't part of the code
+WhatsApp Image*
+
+# Ignore any large dataset folders if you create them later (e.g., data/)
+# data/
