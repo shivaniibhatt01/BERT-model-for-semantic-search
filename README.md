@@ -104,17 +104,3 @@ scores = torch.matmul(q_emb, p_emb.T)
 print(scores)  # higher score = more semantically relevant passage
 ```
 
-## Known Limitations / TODO
-- [ ] Replace hardcoded local file paths in `test.py` with relative paths
-- [ ] Add a `requirements.txt` for reproducible installs
-- [ ] Separate model definition, training, and inference into distinct scripts
-- [ ] Extend evaluation to PDF-based retrieval (the `pdfs/` folder is currently for manual testing)
-
-## License
-[Add your license here, e.g., MIT]
-=======
-# copy the downloaded README.md into your project folder, then:
-git add README.md
-git commit -m "Add README"
-git push origin main
->>>>>>> d9583cc3cf5134400831f854ce46cab931628116
